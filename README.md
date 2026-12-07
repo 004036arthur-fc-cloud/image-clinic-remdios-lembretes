@@ -24,10 +24,7 @@ As contas precisam ser da clínica, porque é ela quem responde pelos dados.
 No Supabase: **New project**, região **South America (São Paulo)**.
 
 ## 3. Montar o banco
-No **SQL Editor**, cole e rode, nesta ordem:
-1. `supabase/migrations/0001_banco.sql`
-2. `supabase/migrations/0002_fotos_e_tempo_real.sql`
-3. `supabase/2_dados_inventados.sql` (só para testar)
+No **SQL Editor**, cole tudo o que está em `supabase/montar-banco.sql` e clique em **Run**, uma vez só.
 
 ## 4. Configurar o login (menu Authentication)
 - **URL Configuration**: em Site URL, o endereço do site do paciente. Em Redirect URLs, o endereço do site da doutora.
