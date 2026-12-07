@@ -19,11 +19,13 @@ try:
     # convite
     d.click('#dt-pacientes');d.wait_for_timeout(200);d.locator('.pi:has-text("Ana Lopes")').click();d.click('button:has-text("Gerar código")');d.wait_for_selector('button:has-text("Código ")');cod=d.inner_text('[data-a=dCopy]').replace('Código','').strip();t('código',len(cod)==11);d.screenshot(path=T+'d_pac.png')
     p=pg('paciente',390,844);p.screenshot(path=T+'p_login.png');t('sem entrada da doutora','Área da doutora' not in p.content())
-    def login(q,em):
-        q.fill('#em',em);q.click('button:has-text("Receber código")');q.wait_for_selector('#ot');q.fill('#ot','123456');q.click('.lg button:has-text("Entrar")')
-    p.fill('#em','ana@teste');p.click('button:has-text("Receber código")');p.wait_for_selector('#ot');p.fill('#ot','999999');p.click('.lg button:has-text("Entrar")');p.wait_for_timeout(300);t('otp errado','errado' in p.inner_text('#lerr'));p.fill('#ot','123456');p.click('.lg button:has-text("Entrar")');p.wait_for_selector('#code');p.screenshot(path=T+'p_convite.png')
-    p.fill('#code','AAAAA-BBBBB');p.check('#ok');p.click('button:has-text("Confirmar")');p.wait_for_timeout(400);t('convite errado','não encontrado' in p.inner_text('#lerr'));p.fill('#code',cod);p.click('button:has-text("Confirmar")');p.wait_for_timeout(900);t('ana entrou','Effaclar' in p.content() or 'CeraVe' in p.content());p.screenshot(path=T+'p_hoje.png')
-    e=pg('paciente');login(e,'outro@teste');e.wait_for_selector('#code');e.fill('#code',cod);e.check('#ok');e.click('button:has-text("Confirmar")');e.wait_for_timeout(400);t('código não vale 2 vezes','não encontrado' in e.inner_text('#lerr'))
+    def login(q,em,c=None):
+        q.click('#lg-cad' if c else '#lg-ent')
+        if c: q.fill('#code',c);q.check('#ok')
+        q.fill('#em',em);q.locator('.lg > button.p').click();q.wait_for_selector('#ot');q.fill('#ot','123456');q.click('.lg button:has-text("Entrar")')
+    p.fill('#code','AAAAA-BBBBB');p.check('#ok');p.fill('#em','ana@teste');p.locator('.lg > button.p').click();p.wait_for_selector('#ot');p.fill('#ot','999999');p.click('.lg button:has-text("Entrar")');p.wait_for_timeout(300);t('otp errado','errado' in p.inner_text('#lerr'));p.fill('#ot','123456');p.click('.lg button:has-text("Entrar")');p.wait_for_selector('#code');p.screenshot(path=T+'p_convite.png')
+    t('convite errado','não encontrado' in p.inner_text('#lerr'));p.fill('#code',cod);p.check('#ok');p.click('button:has-text("Confirmar")');p.wait_for_timeout(900);t('ana entrou','Effaclar' in p.content() or 'CeraVe' in p.content());p.screenshot(path=T+'p_hoje.png')
+    e=pg('paciente');login(e,'outro@teste',cod);e.wait_for_timeout(700);t('código não vale 2 vezes','não encontrado' in e.inner_text('#lerr'))
     m=pg('paciente');login(m,'doutora@teste');m.wait_for_timeout(600);t('doutora não entra no app do paciente','é da equipe' in m.inner_text('body'))
     # marcar uso e recarregar
     bt=p.locator('#app [data-a=done]').first;bt.click();p.wait_for_timeout(400);p.reload();p.wait_for_timeout(900);d.wait_for_timeout(900);t('uso guardado no servidor',p.evaluate("JSON.stringify(me().done)")!='{}' if False else p.locator('#app [data-a=done]').first.get_attribute('aria-pressed')=='true')

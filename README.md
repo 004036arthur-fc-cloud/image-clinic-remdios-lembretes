@@ -29,6 +29,7 @@ No **SQL Editor**, cole tudo o que está em `supabase/montar-banco.sql` e clique
 ## 4. Configurar o login (menu Authentication)
 - **URL Configuration**: em Site URL, o endereço do site do paciente. Em Redirect URLs, o endereço do site da doutora.
 - **Email**: deixe ligado, com senha mínima de 12.
+- **Enquanto `email:false` em `paciente/config.js`** (só para testes): em Authentication > Sign In / Providers, desligue **Confirm email**. Ligue de novo antes de receber pacientes de verdade.
 - **Multi-Factor**: TOTP ligado.
 - **Email Templates**: em "Magic Link" e em "Confirm signup", troque o link por `Seu código é {{ .Token }}`. Sem isso o paciente não recebe o código.
 - **SMTP**: ligue um serviço de envio de e-mail. O envio que vem de fábrica serve só para teste e não chega a pacientes.
@@ -46,6 +47,7 @@ Authentication > Users > **Add user** (ela digita a própria senha). Depois rode
 - [ ] Plano pago do Supabase (o grátis pausa sozinho e não faz cópia de segurança)
 - [ ] A Dra. Michelle aprovar todos os textos de saúde do app
 - [ ] Combinar quem olha as mensagens urgentes, e em que horário. O app ainda **não** manda aviso para o celular da doutora
+- [ ] Ligar **Confirm email** no Supabase e trocar `email:false` por `email:true` no `paciente/config.js`. Antes, apagar os cadastros de teste
 - [ ] Trocar `teste:true` por `teste:false` nos dois `config.js`
 
 ## Testes
