@@ -1,7 +1,8 @@
 <!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.supabase.co; font-src 'self'; connect-src 'self' data: https://*.supabase.co wss://*.supabase.co; base-uri 'none'; form-action 'self'">
-<meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.supabase.co; font-src 'self'; manifest-src 'self'; worker-src 'self'; connect-src 'self' data: https://*.supabase.co wss://*.supabase.co; base-uri 'none'; form-action 'self'">
+<meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icone/192.png"><link rel="apple-touch-icon" href="icone/180.png"><meta name="theme-color" content="#43102a"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="IC Doutora">
 <title>Image Clinic Doutora</title>
 <meta name="robots" content="noindex">
 <style>
@@ -47,4 +48,4 @@ body.doc .top,body.doc>footer{display:none}body.doc{padding-bottom:0!important}.
 </style>
 <main id="app"></main>
 <div id="toast" role="status" hidden></div>
-<script src="supabase.js"></script><script src="config.js"></script><script src="app.js"></script></body></html>
+<script src="supabase.js"></script><script src="config.js"></script><script src="app.js"></script><script src="instalar.js"></script></body></html>

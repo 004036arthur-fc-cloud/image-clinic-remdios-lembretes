@@ -1,7 +1,8 @@
 <!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.supabase.co; font-src 'self'; connect-src 'self' data: https://*.supabase.co wss://*.supabase.co; base-uri 'none'; form-action 'self'">
-<meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.supabase.co; font-src 'self'; manifest-src 'self'; worker-src 'self'; connect-src 'self' data: https://*.supabase.co wss://*.supabase.co; base-uri 'none'; form-action 'self'">
+<meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icone/192.png"><link rel="apple-touch-icon" href="icone/180.png"><meta name="theme-color" content="#6a1537"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Image Clinic">
 <title>Image Clinic App</title>
 <meta name="description" content="Image Clinic: sua rotina de pele e a Dra. Michelle Diniz, sempre por perto.">
 <style>
@@ -50,6 +51,6 @@ footer{background:light-dark(#43102a,#2a0d1c);color:#fbeaf0}footer .w{padding-bl
 #toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%);background:#2c1322;color:#fff;border-radius:16px;padding:8px 12px 8px 20px;display:flex;gap:10px;align-items:center;min-height:50px;width:max-content;max-width:calc(100vw - 32px);z-index:30;box-shadow:0 0 0 1px #ffffff33}#toast button{border:0;background:none;color:#b9caf5;font-weight:700;min-height:44px;cursor:pointer}@media(max-width:700px){#toast{bottom:150px}}
 </style>
 <main id="app"></main>
-<footer><div class="w"><div><b>Não existe beleza sem saúde</b><p id="ft">O app não emite receita e não substitui consulta. Emergência: SAMU 192. Fotos: Burst, Open Beauty Facts (CC BY-SA) e Wikimedia Commons. <a href="privacidade.html" style="color:inherit">Aviso de privacidade</a></p></div><div class="row" id="conta" hidden><button class="b" data-a="dados">Baixar meus dados</button><button class="b" data-a="excluir">Pedir exclusão</button><button class="b" data-a="logout">Sair da conta</button></div></div></footer>
+<footer><div class="w"><div><b>Não existe beleza sem saúde</b><p id="ft">O app não emite receita e não substitui consulta. Emergência: SAMU 192. Fotos: Burst, Open Beauty Facts (CC BY-SA) e Wikimedia Commons. <a href="privacidade.html" style="color:inherit">Aviso de privacidade</a></p></div><div class="row" id="conta" hidden><button class="b" data-a="instalar" hidden>Instalar no celular</button><button class="b" data-a="dados">Baixar meus dados</button><button class="b" data-a="excluir">Pedir exclusão</button><button class="b" data-a="logout">Sair da conta</button></div></div></footer>
 <div id="toast" role="status" hidden></div>
-<script src="supabase.js"></script><script src="config.js"></script><script src="app.js"></script></body></html>
+<script src="supabase.js"></script><script src="config.js"></script><script src="app.js"></script><script src="instalar.js"></script></body></html>
