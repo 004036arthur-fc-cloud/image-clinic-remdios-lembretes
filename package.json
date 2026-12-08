@@ -3,7 +3,9 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "scripts": { "test": "node testes/seguranca.mjs" },
+  "scripts": {
+    "test": "node testes/seguranca.mjs && node testes/receita.mjs"
+  },
   "devDependencies": {
     "@electric-sql/pglite": "^0.6.2",
     "@supabase/supabase-js": "^2.120.0"

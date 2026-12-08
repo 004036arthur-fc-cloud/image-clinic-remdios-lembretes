@@ -26,6 +26,8 @@ No Supabase: **New project**, região **South America (São Paulo)**.
 ## 3. Montar o banco
 No **SQL Editor**, cole tudo o que está em `supabase/montar-banco.sql` e clique em **Run**, uma vez só.
 
+Se o banco já foi montado antes de 8/12/2026, rode também `supabase/atualizar-receita.sql`.
+
 ## 4. Configurar o login (menu Authentication)
 - **URL Configuration**: em Site URL, o endereço do site do paciente. Em Redirect URLs, o endereço do site da doutora.
 - **Email**: deixe ligado, com senha mínima de 12.
@@ -45,6 +47,7 @@ Authentication > Users > **Add user** (ela digita a própria senha). Depois rode
 - [ ] Um programador revisar a segurança
 - [ ] Um advogado revisar `paciente/privacidade.html` e a adequação à LGPD
 - [ ] Plano pago do Supabase (o grátis pausa sozinho e não faz cópia de segurança)
+- [ ] Testar a leitura com receitas do programa que a clínica usa, sempre com nomes inventados
 - [ ] A Dra. Michelle aprovar todos os textos de saúde do app
 - [ ] Combinar quem olha as mensagens urgentes, e em que horário. O app ainda **não** manda aviso para o celular da doutora
 - [ ] Ligar **Confirm email** no Supabase e trocar `email:false` por `email:true` no `paciente/config.js`. Antes, apagar os cadastros de teste
