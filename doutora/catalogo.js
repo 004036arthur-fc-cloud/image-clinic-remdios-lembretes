@@ -71,58 +71,397 @@ C|Uriage|Água Termal;Hyséac Gel de Limpeza;Hyséac 3-Regul+;Hyséac Mat;Hyséa
 C|Vaseline|Jelly Original;Loção Intensive Care;Lip Therapy
 C|Vichy|Minéral 89 Olhos;Minéral 89 Probiotic Fractions;Minéral 89 Creme 72h;Normaderm Gel de Limpeza Phytosolution;Normaderm Phytosolution Hidratante;Normaderm Sabonete em Barra;Normaderm Skin Corrector;Normaderm S.O.S;Normaderm Sérum Probio-BHA;Pureté Thermale Água Micelar;Pureté Thermale Espuma;Aqualia Thermal Leve;Aqualia Thermal Rica;Aqualia Thermal Sérum;Liftactiv Supreme;Liftactiv Collagen Specialist;Liftactiv Collagen Specialist Noite;Liftactiv Specialist Vitamina C;Liftactiv B3 Sérum Antimanchas;Liftactiv H.A. Epidermic Filler;Liftactiv Retinol Specialist;Liftactiv Olhos;Neovadiol Pós-Menopausa;Neovadiol Peri-Menopausa;Capital Soleil UV-Age Daily FPS 60;Capital Soleil Toque Seco FPS 50;Capital Soleil Purify FPS 70;Capital Soleil UV-Glow FPS 60;Ideal Soleil Clarify FPS 60;Dercos Shampoo Energizante;Dercos Anticaspa DS;Dercos Anticaspa DS Cabelos Secos;Dercos Densi-Solutions Shampoo;Dercos Aminexil Clinical 5;Dercos Kera-Solutions;Desodorante 48h;Dermablend Fluido;Água Termal Mineralizante
 C|Weleda|Skin Food;Creme de Calêndula Bebê;Óleo de Arnica;Óleo de Estrias
+M|AAS|Ácido acetilsalicílico
+M|Abilify|Aripiprazol
+M|Actemra|Tocilizumabe
+M|Acular LS|Cetorolaco
+M|Adalat|Nifedipino
+M|Addera D3|Colecalciferol
+M|Adtralza|Tralocinumabe
 M|Advantan|0,1% creme;0,1% loção;0,1% pomada
+M|Advil|Ibuprofeno
+M|Aerolin|Salbutamol
+M|Afrin|Oximetazolina
+M|Akineton|Biperideno
+M|Aldactone|Espironolactona
+M|Aldomet|Metildopa
+M|Alenia|Formoterol + budesonida
+M|Alivium|Ibuprofeno
 M|Allegra|120 mg;180 mg
+M|Allurene|Dienogeste
+M|Alphagan|Brimonidina
+M|Amaryl|Glimepirida
+M|Amoxil|Amoxicilina
+M|Amplictil|Clorpromazina
+M|Anador|Dipirona
+M|Anafranil|Clomipramina
+M|Ancoron|Amiodarona
+M|Annita|Nitazoxanida
+M|Aprovel|Irbesartana
+M|Aradois|Losartana
+M|Arava|Leflunomida
+M|Arcoxia|Etoricoxibe
+M|Aspirina|Ácido acetilsalicílico
+M|Assert|Sertralina
+M|Atacand|Candesartana
+M|Atenol|Atenolol
+M|Atensina|Clonidina
+M|Atentah|Atomoxetina
+M|Atrovent|Ipratrópio
+M|Avalox|Moxifloxacino
+M|Avamys|Fluticasona
+M|Avodart|Dutasterida
 M|Azelan|Gel 15%;Creme 20%
+M|Azilect|Rasagilina
+M|Azulfidine|Sulfassalazina
+M|Bactrim|Sulfametoxazol + trimetoprima
 M|Bactroban|Pomada;Creme
+M|Benicar|Olmesartana
 M|Benzac|AC 2,5% gel;AC 5% gel;AC 10% gel
+M|Bepantol Baby|Dexpantenol
+M|Berotec|Fenoterol
 M|Betnovate|Creme;Pomada;Capilar
+M|Bimzelx|Bimequizumabe
+M|Bisolvon|Bromexina
+M|Botox|Toxina botulínica
+M|Brilinta|Ticagrelor
+M|Brintellix|Vortioxetina
+M|Buscopan|Escopolamina
+M|Buscopan Composto|Escopolamina + dipirona
+M|Busonid|Budesonida
 M|Candicort|Creme;Pomada
 M|Canesten|Creme;Solução
+M|Capoten|Captopril
+M|Carbolitium|Lítio
+M|Cardizem|Diltiazem
+M|Carduran|Doxazosina
+M|Cataflam|Diclofenaco potássico
+M|Celebra|Celecoxibe
+M|Celestone|Betametasona
+M|Centrum|Polivitamínico
+M|Cerazette|Desogestrel
+M|Cerumin|Trietanolamina
+M|Champix|Vareniclina
+M|Cialis|Tadalafila
 M|Cibinqo|100 mg comprimido;200 mg comprimido
+M|Ciloxan|Ciprofloxacino
+M|Cimzia|Certolizumabe pegol
+M|Cipramil|Citalopram
+M|Cipro|Ciprofloxacino
+M|Citalor|Atorvastatina
+M|Citoneurin|Complexo B
+M|Claritin|Loratadina
+M|Claritin D|Loratadina + pseudoefedrina
+M|Clavulin|Amoxicilina + clavulanato
+M|Clenil|Beclometasona
+M|Clexane|Enoxaparina
 M|Clindoxyl|Gel;Control gel
+M|Clorana|Hidroclorotiazida
+M|Concerta|Metilfenidato
+M|Concor|Bisoprolol
+M|Coreg|Carvedilol
 M|Cosentyx|150 mg injeção
+M|Cosopt|Timolol + dorzolamida
+M|Cozaar|Losartana
+M|Crestor|Rosuvastatina
+M|Cymbalta|Duloxetina
+M|Daforin|Fluoxetina
 M|Daivobet|Pomada;Gel
 M|Daivonex|Pomada
+M|Dalacin C|Clindamicina
 M|Dalacin T|1% solução
+M|Daonil|Glibenclamida
+M|Decadron|Dexametasona
+M|Depakene|Ácido valproico
+M|Depakote|Divalproato de sódio
+M|Depo-Medrol|Metilprednisolona
+M|Depo-Provera|Medroxiprogesterona
+M|Depura|Colecalciferol
+M|Dermazine|Sulfadiazina de prata
+M|Desalex|Desloratadina
+M|Dexilant|Dexlansoprazol
+M|Diamicron|Gliclazida
+M|Diane 35|Etinilestradiol + ciproterona
+M|Dicetel|Pinavério
 M|Differin|0,1% gel;0,3% gel
+M|Digedrat|Trimebutina
+M|Digesan|Bromoprida
+M|Dimorf|Morfina
+M|Diovan|Valsartana
 M|Diprogenta|Creme;Pomada
 M|Diprosalic|Pomada;Solução
 M|Diprosone|Creme;Pomada
+M|Diprospan|Betametasona
+M|Donaren|Trazodona
+M|Dorflex|Orfenadrina + dipirona + cafeína
+M|Dormonid|Midazolam
+M|Dostinex|Cabergolina
+M|Dramin|Dimenidrinato
+M|Dulcolax|Bisacodil
+M|Duodart|Dutasterida + tansulosina
 M|Dupixent|200 mg injeção;300 mg injeção
+M|Dysport|Toxina botulínica
+M|Ebix|Memantina
+M|Efexor XR|Venlafaxina
 M|Efurix|Creme
 M|Elidel|1% creme
+M|Eliquis|Apixabana
 M|Elocom|0,1% creme;0,1% pomada;0,1% loção
 M|Enbrel|50 mg injeção
+M|Entresto|Sacubitril + valsartana
+M|Entyvio|Vedolizumabe
 M|Epiduo|Gel;Forte Gel
+M|Eranz|Donepezila
+M|Euthyrox|Levotiroxina
+M|Exelon|Rivastigmina
+M|Farlac|Lactulose
+M|Feldene|Piroxicam
+M|Fenergan|Prometazina
+M|Ferinject|Carboximaltose férrica
+M|Flagyl|Metronidazol
+M|Flixonase|Fluticasona
+M|Flogoral|Benzidamina
+M|Floratil|Saccharomyces boulardii
+M|Fluimucil|Acetilcisteína
+M|Forxiga|Dapagliflozina
+M|Fosamax|Alendronato
+M|Frontal|Alprazolam
 M|Fungirox|Creme;Esmalte;Solução
-M|Genérico|Adapaleno 0,1% gel;Adapaleno 0,1% creme;Adapaleno 0,3% gel;Adapaleno 0,1% + peróxido de benzoíla 2,5% gel;Adapaleno 0,3% + peróxido de benzoíla 2,5% gel;Tretinoína 0,025% creme;Tretinoína 0,05% creme;Tretinoína 0,1% creme;Tretinoína 0,025% gel;Tretinoína 0,025% + clindamicina 1,2% gel;Isotretinoína 10 mg cápsula;Isotretinoína 20 mg cápsula;Peróxido de benzoíla 2,5% gel;Peróxido de benzoíla 5% gel;Peróxido de benzoíla 10% gel;Clindamicina 1% gel;Clindamicina 1% solução;Clindamicina 1% + peróxido de benzoíla 5% gel;Eritromicina 2% gel;Eritromicina 2% solução;Eritromicina 4% gel;Ácido azelaico 15% gel;Ácido azelaico 20% creme;Ácido salicílico 2% sabonete;Doxiciclina 100 mg comprimido;Minociclina 100 mg comprimido;Limeciclina 150 mg cápsula;Limeciclina 300 mg cápsula;Tetraciclina 500 mg cápsula;Azitromicina 500 mg comprimido;Sulfametoxazol 400 mg + trimetoprima 80 mg;Cefalexina 500 mg cápsula;Cefalexina 250 mg/5 ml suspensão;Amoxicilina 500 mg cápsula;Amoxicilina 875 mg + clavulanato 125 mg;Espironolactona 25 mg comprimido;Espironolactona 50 mg comprimido;Espironolactona 100 mg comprimido;Metronidazol 0,75% gel;Metronidazol 250 mg comprimido;Ivermectina 1% creme;Ivermectina 6 mg comprimido;Permetrina 5% loção;Permetrina 1% loção;Benzoato de benzila 25% emulsão;Deltametrina 0,02% loção;Monossulfiram 25% solução;Enxofre 6% pomada;Hidrocortisona 1% creme;Hidrocortisona 1% pomada;Desonida 0,05% creme;Desonida 0,05% loção;Desonida 0,05% pomada;Desonida 0,05% gel;Mometasona 0,1% creme;Mometasona 0,1% pomada;Mometasona 0,1% loção;Betametasona 0,05% creme;Betametasona 0,05% pomada;Betametasona 0,1% creme;Betametasona 0,1% loção capilar;Clobetasol 0,05% creme;Clobetasol 0,05% pomada;Clobetasol 0,05% solução capilar;Clobetasol 0,05% shampoo;Fluocinolona 0,01% solução capilar;Fluticasona 0,05% creme;Triancinolona 0,1% pomada oral;Dexametasona 0,1% creme;Metilprednisolona 0,1% creme;Betametasona + ácido salicílico pomada;Betametasona + ácido salicílico loção;Betametasona + gentamicina creme;Betametasona + cetoconazol creme;Betametasona + cetoconazol + neomicina creme;Betametasona + cetoconazol + neomicina pomada;Dexametasona + neomicina creme;Hidroquinona + tretinoína + fluocinolona creme;Hidroquinona 4% creme;Hidroquinona 2% creme;Ácido tranexâmico 250 mg comprimido;Tacrolimo 0,03% pomada;Tacrolimo 0,1% pomada;Pimecrolimo 1% creme;Calcipotriol 50 mcg/g pomada;Calcipotriol + betametasona pomada;Calcipotriol + betametasona gel;Coaltar 1% shampoo;Coaltar 4% shampoo;Ureia 10% creme;Ureia 20% creme;Ureia 40% creme;Lactato de amônio 12% loção;Mupirocina 2% pomada;Ácido fusídico 2% creme;Ácido fusídico 2% + betametasona 0,1% creme;Ácido fusídico 2% + hidrocortisona 1% creme;Neomicina + bacitracina pomada;Sulfadiazina de prata 1% creme;Gentamicina 0,1% creme;Colagenase 0,6 U/g pomada;Colagenase + cloranfenicol pomada;Cetoconazol 2% creme;Cetoconazol 2% shampoo;Cetoconazol 200 mg comprimido;Miconazol 2% creme;Miconazol 2% loção;Miconazol 2% pó;Clotrimazol 1% creme;Clotrimazol 1% solução;Isoconazol 1% creme;Terbinafina 1% creme;Terbinafina 1% spray;Terbinafina 250 mg comprimido;Ciclopirox olamina 1% creme;Ciclopirox olamina 1% solução;Ciclopirox 8% esmalte;Amorolfina 5% esmalte;Butenafina 1% creme;Tioconazol 1% creme;Tioconazol 28% solução para unhas;Nistatina + óxido de zinco pomada;Nistatina 100.000 UI/ml suspensão;Fluconazol 150 mg cápsula;Itraconazol 100 mg cápsula;Griseofulvina 500 mg comprimido;Sulfeto de selênio 2,5% shampoo;Piritionato de zinco 1% shampoo;Aciclovir 5% creme;Aciclovir 200 mg comprimido;Aciclovir 400 mg comprimido;Valaciclovir 500 mg comprimido;Fanciclovir 125 mg comprimido;Fanciclovir 250 mg comprimido;Fanciclovir 500 mg comprimido;Penciclovir 1% creme;Imiquimode 5% creme;Podofilotoxina 0,15% creme;Fluoruracila 5% creme;Diclofenaco 3% gel;Ácido salicílico 16,5% + ácido lático 14,5% solução;Minoxidil 2% solução;Minoxidil 5% solução;Minoxidil 5% espuma;Minoxidil 2,5 mg cápsula manipulada;Finasterida 1 mg comprimido;Dutasterida 0,5 mg cápsula;Alfaestradiol 0,025% solução;Prednisona 5 mg comprimido;Prednisona 20 mg comprimido;Prednisolona 20 mg comprimido;Prednisolona 3 mg/ml solução;Deflazacorte 6 mg comprimido;Deflazacorte 30 mg comprimido;Dexametasona 4 mg comprimido;Metotrexato 2,5 mg comprimido;Ácido fólico 5 mg comprimido;Acitretina 10 mg cápsula;Acitretina 25 mg cápsula;Ciclosporina 25 mg cápsula;Ciclosporina 50 mg cápsula;Ciclosporina 100 mg cápsula;Azatioprina 50 mg comprimido;Micofenolato de mofetila 500 mg comprimido;Hidroxicloroquina 400 mg comprimido;Dapsona 100 mg comprimido;Colchicina 0,5 mg comprimido;Talidomida 100 mg comprimido;Pentoxifilina 400 mg comprimido;Metoxisaleno 10 mg cápsula;Desloratadina 5 mg comprimido;Desloratadina 0,5 mg/ml xarope;Loratadina 10 mg comprimido;Loratadina 1 mg/ml xarope;Cetirizina 10 mg comprimido;Levocetirizina 5 mg comprimido;Fexofenadina 120 mg comprimido;Fexofenadina 180 mg comprimido;Bilastina 20 mg comprimido;Ebastina 10 mg comprimido;Rupatadina 10 mg comprimido;Hidroxizina 25 mg comprimido;Hidroxizina 2 mg/ml solução;Dexclorfeniramina 2 mg comprimido;Dexclorfeniramina 10 mg/g creme;Prometazina 25 mg comprimido;Doxepina 10 mg cápsula;Gabapentina 300 mg cápsula;Biotina 5 mg cápsula;Zinco quelado 30 mg cápsula;Nicotinamida 500 mg comprimido;Polypodium leucotomos 250 mg cápsula;Cloreto de alumínio 20% solução;Oxibutinina 5 mg comprimido;Óxido de zinco pomada;Pasta d'água;Calamina loção;Dexpantenol 5% pomada;Clorexidina 2% solução;Clorexidina 4% degermante;Permanganato de potássio 100 mg comprimido;Água boricada 3%;Brimonidina 0,33% gel;Timolol 0,5% colírio;Propranolol 40 mg comprimido;Bimatoprosta 0,03% solução para cílios;Lidocaína 2,5% + prilocaína 2,5% creme;Lidocaína 4% creme;Heparinoide 5 mg/g gel;Adalimumabe 40 mg injeção;Etanercepte 50 mg injeção;Infliximabe 100 mg injeção
+M|Galvus|Vildagliptina
+M|Gardenal|Fenobarbital
+M|Gaviscon|Alginato de sódio + bicarbonato
+M|Genérico|Adapaleno 0,1% gel;Adapaleno 0,1% creme;Adapaleno 0,3% gel;Adapaleno 0,1% + peróxido de benzoíla 2,5% gel;Adapaleno 0,3% + peróxido de benzoíla 2,5% gel;Tretinoína 0,025% creme;Tretinoína 0,05% creme;Tretinoína 0,1% creme;Tretinoína 0,025% gel;Tretinoína 0,025% + clindamicina 1,2% gel;Isotretinoína 10 mg cápsula;Isotretinoína 20 mg cápsula;Peróxido de benzoíla 2,5% gel;Peróxido de benzoíla 5% gel;Peróxido de benzoíla 10% gel;Clindamicina 1% gel;Clindamicina 1% solução;Clindamicina 1% + peróxido de benzoíla 5% gel;Eritromicina 2% gel;Eritromicina 2% solução;Eritromicina 4% gel;Ácido azelaico 15% gel;Ácido azelaico 20% creme;Ácido salicílico 2% sabonete;Doxiciclina 100 mg comprimido;Minociclina 100 mg comprimido;Limeciclina 150 mg cápsula;Limeciclina 300 mg cápsula;Tetraciclina 500 mg cápsula;Azitromicina 500 mg comprimido;Sulfametoxazol 400 mg + trimetoprima 80 mg;Cefalexina 500 mg cápsula;Cefalexina 250 mg/5 ml suspensão;Amoxicilina 500 mg cápsula;Amoxicilina 875 mg + clavulanato 125 mg;Espironolactona 25 mg comprimido;Espironolactona 50 mg comprimido;Espironolactona 100 mg comprimido;Metronidazol 0,75% gel;Metronidazol 250 mg comprimido;Ivermectina 1% creme;Ivermectina 6 mg comprimido;Permetrina 5% loção;Permetrina 1% loção;Benzoato de benzila 25% emulsão;Deltametrina 0,02% loção;Monossulfiram 25% solução;Enxofre 6% pomada;Hidrocortisona 1% creme;Hidrocortisona 1% pomada;Desonida 0,05% creme;Desonida 0,05% loção;Desonida 0,05% pomada;Desonida 0,05% gel;Mometasona 0,1% creme;Mometasona 0,1% pomada;Mometasona 0,1% loção;Betametasona 0,05% creme;Betametasona 0,05% pomada;Betametasona 0,1% creme;Betametasona 0,1% loção capilar;Clobetasol 0,05% creme;Clobetasol 0,05% pomada;Clobetasol 0,05% solução capilar;Clobetasol 0,05% shampoo;Fluocinolona 0,01% solução capilar;Fluticasona 0,05% creme;Triancinolona 0,1% pomada oral;Dexametasona 0,1% creme;Metilprednisolona 0,1% creme;Betametasona + ácido salicílico pomada;Betametasona + ácido salicílico loção;Betametasona + gentamicina creme;Betametasona + cetoconazol creme;Betametasona + cetoconazol + neomicina creme;Betametasona + cetoconazol + neomicina pomada;Dexametasona + neomicina creme;Hidroquinona + tretinoína + fluocinolona creme;Hidroquinona 4% creme;Hidroquinona 2% creme;Ácido tranexâmico 250 mg comprimido;Tacrolimo 0,03% pomada;Tacrolimo 0,1% pomada;Pimecrolimo 1% creme;Calcipotriol 50 mcg/g pomada;Calcipotriol + betametasona pomada;Calcipotriol + betametasona gel;Coaltar 1% shampoo;Coaltar 4% shampoo;Ureia 10% creme;Ureia 20% creme;Ureia 40% creme;Lactato de amônio 12% loção;Mupirocina 2% pomada;Ácido fusídico 2% creme;Ácido fusídico 2% + betametasona 0,1% creme;Ácido fusídico 2% + hidrocortisona 1% creme;Neomicina + bacitracina pomada;Sulfadiazina de prata 1% creme;Gentamicina 0,1% creme;Colagenase 0,6 U/g pomada;Colagenase + cloranfenicol pomada;Cetoconazol 2% creme;Cetoconazol 2% shampoo;Cetoconazol 200 mg comprimido;Miconazol 2% creme;Miconazol 2% loção;Miconazol 2% pó;Clotrimazol 1% creme;Clotrimazol 1% solução;Isoconazol 1% creme;Terbinafina 1% creme;Terbinafina 1% spray;Terbinafina 250 mg comprimido;Ciclopirox olamina 1% creme;Ciclopirox olamina 1% solução;Ciclopirox 8% esmalte;Amorolfina 5% esmalte;Butenafina 1% creme;Tioconazol 1% creme;Tioconazol 28% solução para unhas;Nistatina + óxido de zinco pomada;Nistatina 100.000 UI/ml suspensão;Fluconazol 150 mg cápsula;Itraconazol 100 mg cápsula;Griseofulvina 500 mg comprimido;Sulfeto de selênio 2,5% shampoo;Piritionato de zinco 1% shampoo;Aciclovir 5% creme;Aciclovir 200 mg comprimido;Aciclovir 400 mg comprimido;Valaciclovir 500 mg comprimido;Fanciclovir 125 mg comprimido;Fanciclovir 250 mg comprimido;Fanciclovir 500 mg comprimido;Penciclovir 1% creme;Imiquimode 5% creme;Podofilotoxina 0,15% creme;Fluoruracila 5% creme;Diclofenaco 3% gel;Ácido salicílico 16,5% + ácido lático 14,5% solução;Minoxidil 2% solução;Minoxidil 5% solução;Minoxidil 5% espuma;Minoxidil 2,5 mg cápsula manipulada;Finasterida 1 mg comprimido;Dutasterida 0,5 mg cápsula;Alfaestradiol 0,025% solução;Prednisona 5 mg comprimido;Prednisona 20 mg comprimido;Prednisolona 20 mg comprimido;Prednisolona 3 mg/ml solução;Deflazacorte 6 mg comprimido;Deflazacorte 30 mg comprimido;Dexametasona 4 mg comprimido;Metotrexato 2,5 mg comprimido;Ácido fólico 5 mg comprimido;Acitretina 10 mg cápsula;Acitretina 25 mg cápsula;Ciclosporina 25 mg cápsula;Ciclosporina 50 mg cápsula;Ciclosporina 100 mg cápsula;Azatioprina 50 mg comprimido;Micofenolato de mofetila 500 mg comprimido;Hidroxicloroquina 400 mg comprimido;Dapsona 100 mg comprimido;Colchicina 0,5 mg comprimido;Talidomida 100 mg comprimido;Pentoxifilina 400 mg comprimido;Metoxisaleno 10 mg cápsula;Desloratadina 5 mg comprimido;Desloratadina 0,5 mg/ml xarope;Loratadina 10 mg comprimido;Loratadina 1 mg/ml xarope;Cetirizina 10 mg comprimido;Levocetirizina 5 mg comprimido;Fexofenadina 120 mg comprimido;Fexofenadina 180 mg comprimido;Bilastina 20 mg comprimido;Ebastina 10 mg comprimido;Rupatadina 10 mg comprimido;Hidroxizina 25 mg comprimido;Hidroxizina 2 mg/ml solução;Dexclorfeniramina 2 mg comprimido;Dexclorfeniramina 10 mg/g creme;Prometazina 25 mg comprimido;Doxepina 10 mg cápsula;Gabapentina 300 mg cápsula;Biotina 5 mg cápsula;Zinco quelado 30 mg cápsula;Nicotinamida 500 mg comprimido;Polypodium leucotomos 250 mg cápsula;Cloreto de alumínio 20% solução;Oxibutinina 5 mg comprimido;Óxido de zinco pomada;Pasta d'água;Calamina loção;Dexpantenol 5% pomada;Clorexidina 2% solução;Clorexidina 4% degermante;Permanganato de potássio 100 mg comprimido;Água boricada 3%;Brimonidina 0,33% gel;Timolol 0,5% colírio;Propranolol 40 mg comprimido;Bimatoprosta 0,03% solução para cílios;Lidocaína 2,5% + prilocaína 2,5% creme;Lidocaína 4% creme;Heparinoide 5 mg/g gel;Adalimumabe 40 mg injeção;Etanercepte 50 mg injeção;Infliximabe 100 mg injeção;Paracetamol 500 mg comprimido;Paracetamol 750 mg comprimido;Paracetamol 200 mg/ml gotas;Paracetamol 32 mg/ml solução oral;Dipirona 500 mg comprimido;Dipirona 1 g comprimido;Dipirona 500 mg/ml gotas;Dipirona 50 mg/ml solução oral;Dipirona 500 mg/ml injeção;Ibuprofeno 200 mg comprimido;Ibuprofeno 400 mg comprimido;Ibuprofeno 600 mg comprimido;Ibuprofeno 50 mg/ml gotas;Ibuprofeno 100 mg/ml gotas;Ibuprofeno 20 mg/ml suspensão;Naproxeno 250 mg comprimido;Naproxeno 500 mg comprimido;Naproxeno 550 mg comprimido;Diclofenaco sódico 50 mg comprimido;Diclofenaco sódico 75 mg/3 ml injeção;Diclofenaco sódico 100 mg comprimido de liberação prolongada;Diclofenaco potássico 50 mg comprimido;Diclofenaco potássico 15 mg/ml gotas;Diclofenaco dietilamônio 11,6 mg/g gel;Cetoprofeno 100 mg comprimido;Cetoprofeno 150 mg comprimido;Cetoprofeno 200 mg comprimido;Cetoprofeno 25 mg/g gel;Nimesulida 100 mg comprimido;Nimesulida 50 mg/ml gotas;Nimesulida 20 mg/g gel;Meloxicam 7,5 mg comprimido;Meloxicam 15 mg comprimido;Piroxicam 20 mg cápsula;Tenoxicam 20 mg comprimido;Celecoxibe 100 mg cápsula;Celecoxibe 200 mg cápsula;Etoricoxibe 60 mg comprimido;Etoricoxibe 90 mg comprimido;Etoricoxibe 120 mg comprimido;Ácido acetilsalicílico 100 mg comprimido;Ácido acetilsalicílico 500 mg comprimido;Cetorolaco 10 mg comprimido sublingual;Cetorolaco 30 mg/ml injeção;Tramadol 50 mg cápsula;Tramadol 100 mg comprimido;Tramadol 100 mg/ml gotas;Tramadol 50 mg/ml injeção;Paracetamol + codeína 500 mg + 30 mg comprimido;Tramadol + paracetamol 37,5 mg + 325 mg comprimido;Morfina 10 mg comprimido;Morfina 30 mg comprimido;Morfina 10 mg/ml solução oral;Morfina 10 mg/ml injeção;Oxicodona 10 mg comprimido;Oxicodona 20 mg comprimido;Metadona 5 mg comprimido;Metadona 10 mg comprimido;Orfenadrina + dipirona + cafeína comprimido;Ciclobenzaprina 5 mg comprimido;Ciclobenzaprina 10 mg comprimido;Carisoprodol+paracetamol+diclofenaco+cafeína comprimido;Baclofeno 10 mg comprimido;Tizanidina 2 mg comprimido;Escopolamina 10 mg comprimido;Escopolamina 20 mg/ml injeção;Escopolamina + dipirona 10 mg + 250 mg comprimido;Escopolamina + dipirona gotas;Sumatriptana 50 mg comprimido;Sumatriptana 100 mg comprimido;Sumatriptana 6 mg injeção;Naratriptana 2,5 mg comprimido;Rizatriptana 10 mg comprimido;Amoxicilina 250 mg/5 ml suspensão;Amoxicilina 875 mg comprimido;Amoxicilina 400 mg/5 ml suspensão;Amoxicilina + clavulanato 500 mg + 125 mg comprimido;Amoxicilina + clavulanato 250 mg + 62,5 mg/5 ml suspensão;Amoxicilina + clavulanato 400 mg + 57 mg/5 ml suspensão;Ampicilina 500 mg cápsula;Ampicilina 1 g injeção;Penicilina G benzatina 1.200.000 UI injeção;Penicilina G benzatina 600.000 UI injeção;Cefalexina 1 g comprimido;Cefadroxila 500 mg cápsula;Cefadroxila 250 mg/5 ml suspensão;Cefuroxima 250 mg comprimido;Cefuroxima 500 mg comprimido;Ceftriaxona 500 mg injeção;Ceftriaxona 1 g injeção;Cefaclor 250 mg/5 ml suspensão;Cefaclor 500 mg cápsula;Azitromicina 200 mg/5 ml suspensão;Azitromicina 600 mg/15 ml suspensão;Claritromicina 250 mg comprimido;Claritromicina 500 mg comprimido;Claritromicina 250 mg/5 ml suspensão;Eritromicina 500 mg comprimido;Eritromicina 125 mg/5 ml suspensão;Clindamicina 150 mg cápsula;Clindamicina 300 mg cápsula;Clindamicina 600 mg/4 ml injeção;Ciprofloxacino 250 mg comprimido;Ciprofloxacino 500 mg comprimido;Levofloxacino 500 mg comprimido;Levofloxacino 750 mg comprimido;Moxifloxacino 400 mg comprimido;Norfloxacino 400 mg comprimido;Nitrofurantoína 100 mg cápsula;Fosfomicina 3 g sachê;Sulfametoxazol + trimetoprima 800 mg + 160 mg comprimido;Sulfametoxazol + trimetoprima 200 mg + 40 mg/5 ml suspensão;Doxiciclina 100 mg cápsula;Metronidazol 400 mg comprimido;Metronidazol 40 mg/ml suspensão;Metronidazol 100 mg/g gel vaginal;Secnidazol 1 g comprimido;Tinidazol 500 mg comprimido;Gentamicina 80 mg/2 ml injeção;Vancomicina 500 mg injeção;Linezolida 600 mg comprimido;Rifampicina 300 mg cápsula;Isoniazida 100 mg comprimido;Isoniazida 300 mg comprimido;Albendazol 400 mg comprimido;Albendazol 40 mg/ml suspensão;Mebendazol 100 mg comprimido;Mebendazol 20 mg/ml suspensão;Nitazoxanida 500 mg comprimido;Nitazoxanida 20 mg/ml suspensão;Praziquantel 600 mg comprimido;Secnidazol suspensão;Nistatina 100.000 UI/ml suspensão oral;Nistatina 25.000 UI/g creme vaginal;Fluconazol 50 mg cápsula;Fluconazol 100 mg cápsula;Clotrimazol 10 mg/g creme vaginal;Miconazol 20 mg/g creme vaginal;Miconazol 20 mg/g gel oral;Oseltamivir 30 mg cápsula;Oseltamivir 45 mg cápsula;Oseltamivir 75 mg cápsula;Aciclovir 800 mg comprimido;Aciclovir 250 mg injeção;Hidroxicloroquina 200 mg comprimido;Cloroquina 150 mg comprimido;Losartana 25 mg comprimido;Losartana 50 mg comprimido;Losartana 100 mg comprimido;Valsartana 80 mg comprimido;Valsartana 160 mg comprimido;Valsartana 320 mg comprimido;Olmesartana 20 mg comprimido;Olmesartana 40 mg comprimido;Telmisartana 40 mg comprimido;Telmisartana 80 mg comprimido;Candesartana 8 mg comprimido;Candesartana 16 mg comprimido;Irbesartana 150 mg comprimido;Irbesartana 300 mg comprimido;Enalapril 5 mg comprimido;Enalapril 10 mg comprimido;Enalapril 20 mg comprimido;Captopril 25 mg comprimido;Captopril 50 mg comprimido;Ramipril 5 mg cápsula;Ramipril 10 mg cápsula;Lisinopril 10 mg comprimido;Lisinopril 20 mg comprimido;Perindopril 5 mg comprimido;Anlodipino 5 mg comprimido;Anlodipino 10 mg comprimido;Nifedipino 10 mg cápsula;Nifedipino 20 mg comprimido de liberação prolongada;Diltiazem 30 mg comprimido;Diltiazem 60 mg comprimido;Verapamil 80 mg comprimido;Hidroclorotiazida 25 mg comprimido;Hidroclorotiazida 50 mg comprimido;Clortalidona 12,5 mg comprimido;Clortalidona 25 mg comprimido;Indapamida 1,5 mg comprimido;Furosemida 40 mg comprimido;Furosemida 20 mg/2 ml injeção;Atenolol 25 mg comprimido;Atenolol 50 mg comprimido;Atenolol 100 mg comprimido;Metoprolol 25 mg comprimido;Metoprolol 50 mg comprimido;Metoprolol 100 mg comprimido;Carvedilol 3,125 mg comprimido;Carvedilol 6,25 mg comprimido;Carvedilol 12,5 mg comprimido;Carvedilol 25 mg comprimido;Bisoprolol 2,5 mg comprimido;Bisoprolol 5 mg comprimido;Bisoprolol 10 mg comprimido;Nebivolol 5 mg comprimido;Clonidina 0,1 mg comprimido;Clonidina 0,15 mg comprimido;Metildopa 250 mg comprimido;Metildopa 500 mg comprimido;Hidralazina 25 mg comprimido;Hidralazina 50 mg comprimido;Losartana + hidroclorotiazida 50 mg + 12,5 mg comprimido;Losartana + hidroclorotiazida 100 mg + 25 mg comprimido;Valsartana + anlodipino 160 mg + 5 mg comprimido;Sacubitril + valsartana 50 mg comprimido;Sacubitril + valsartana 100 mg comprimido;Sacubitril + valsartana 200 mg comprimido;Amiodarona 200 mg comprimido;Digoxina 0,25 mg comprimido;Propafenona 300 mg comprimido;Isossorbida 5 mg comprimido sublingual;Isossorbida 20 mg comprimido;Isossorbida 40 mg comprimido;Trimetazidina 35 mg comprimido;Ivabradina 5 mg comprimido;Sinvastatina 10 mg comprimido;Sinvastatina 20 mg comprimido;Sinvastatina 40 mg comprimido;Atorvastatina 10 mg comprimido;Atorvastatina 20 mg comprimido;Atorvastatina 40 mg comprimido;Atorvastatina 80 mg comprimido;Rosuvastatina 5 mg comprimido;Rosuvastatina 10 mg comprimido;Rosuvastatina 20 mg comprimido;Rosuvastatina 40 mg comprimido;Pravastatina 20 mg comprimido;Pravastatina 40 mg comprimido;Ezetimiba 10 mg comprimido;Ezetimiba + sinvastatina 10 mg + 20 mg comprimido;Fenofibrato 200 mg cápsula;Fenofibrato 250 mg cápsula;Ciprofibrato 100 mg comprimido;Clopidogrel 75 mg comprimido;Ticagrelor 90 mg comprimido;Varfarina 5 mg comprimido;Rivaroxabana 10 mg comprimido;Rivaroxabana 15 mg comprimido;Rivaroxabana 20 mg comprimido;Apixabana 2,5 mg comprimido;Apixabana 5 mg comprimido;Dabigatrana 110 mg cápsula;Dabigatrana 150 mg cápsula;Enoxaparina 40 mg injeção;Enoxaparina 60 mg injeção;Enoxaparina 80 mg injeção;Metformina 500 mg comprimido;Metformina 850 mg comprimido;Metformina 1 g comprimido;Metformina 500 mg comprimido XR;Metformina 750 mg comprimido XR;Glibenclamida 5 mg comprimido;Gliclazida 30 mg comprimido;Gliclazida 60 mg comprimido;Glimepirida 1 mg comprimido;Glimepirida 2 mg comprimido;Glimepirida 4 mg comprimido;Sitagliptina 50 mg comprimido;Sitagliptina 100 mg comprimido;Vildagliptina 50 mg comprimido;Linagliptina 5 mg comprimido;Sitagliptina + metformina 50 mg + 850 mg comprimido;Sitagliptina + metformina 50 mg + 1 g comprimido;Dapagliflozina 10 mg comprimido;Empagliflozina 10 mg comprimido;Empagliflozina 25 mg comprimido;Pioglitazona 15 mg comprimido;Pioglitazona 30 mg comprimido;Semaglutida injeção semanal;Semaglutida 3 mg comprimido;Semaglutida 7 mg comprimido;Semaglutida 14 mg comprimido;Liraglutida 6 mg/ml injeção;Dulaglutida 1,5 mg injeção;Tirzepatida injeção semanal;Insulina NPH 100 UI/ml injeção;Insulina regular 100 UI/ml injeção;Insulina glargina 100 UI/ml injeção;Insulina detemir 100 UI/ml injeção;Insulina degludeca 100 UI/ml injeção;Insulina asparte 100 UI/ml injeção;Insulina lispro 100 UI/ml injeção;Levotiroxina 25 mcg comprimido;Levotiroxina 50 mcg comprimido;Levotiroxina 75 mcg comprimido;Levotiroxina 88 mcg comprimido;Levotiroxina 100 mcg comprimido;Levotiroxina 112 mcg comprimido;Levotiroxina 125 mcg comprimido;Levotiroxina 150 mcg comprimido;Metimazol 5 mg comprimido;Metimazol 10 mg comprimido;Propiltiouracila 100 mg comprimido;Etinilestradiol+levonorgestrel 0,03 mg+0,15 mg comprimido;Etinilestradiol + levonorgestrel 0,02 mg + 0,1 mg comprimido;Etinilestradiol + gestodeno 0,02 mg + 0,075 mg comprimido;Etinilestradiol + drospirenona 0,03 mg + 3 mg comprimido;Etinilestradiol + drospirenona 0,02 mg + 3 mg comprimido;Etinilestradiol + ciproterona 0,035 mg + 2 mg comprimido;Desogestrel 75 mcg comprimido;Levonorgestrel 1,5 mg comprimido;Medroxiprogesterona 150 mg/ml injeção;Medroxiprogesterona 10 mg comprimido;Estradiol 1 mg comprimido;Estradiol 2 mg comprimido;Estradiol gel;Estradiol adesivo;Progesterona 100 mg cápsula;Progesterona 200 mg cápsula;Dienogeste 2 mg comprimido;Testosterona cipionato 200 mg/ml injeção;Testosterona gel 1%;Cabergolina 0,5 mg comprimido;Clomifeno 50 mg comprimido;Alendronato 70 mg comprimido;Risedronato 35 mg comprimido;Colecalciferol 1.000 UI;Colecalciferol 2.000 UI;Colecalciferol 7.000 UI;Colecalciferol 50.000 UI;Colecalciferol gotas;Carbonato de cálcio 500 mg comprimido;Carbonato de cálcio 600 mg comprimido;Carbonato de cálcio + colecalciferol comprimido;Prednisolona 5 mg comprimido;Prednisolona 3 mg/ml solução oral;Dexametasona 0,5 mg comprimido;Dexametasona 0,1 mg/ml elixir;Dexametasona 4 mg/ml injeção;Betametasona 0,5 mg comprimido;Betametasona injeção de depósito;Hidrocortisona 10 mg comprimido;Hidrocortisona 100 mg injeção;Hidrocortisona 500 mg injeção;Metilprednisolona 500 mg injeção;Metilprednisolona 40 mg/ml injeção de depósito;Omeprazol 10 mg cápsula;Omeprazol 20 mg cápsula;Omeprazol 40 mg cápsula;Pantoprazol 20 mg comprimido;Pantoprazol 40 mg comprimido;Esomeprazol 20 mg comprimido;Esomeprazol 40 mg comprimido;Lansoprazol 15 mg cápsula;Lansoprazol 30 mg cápsula;Rabeprazol 10 mg comprimido;Rabeprazol 20 mg comprimido;Dexlansoprazol 30 mg cápsula;Dexlansoprazol 60 mg cápsula;Famotidina 20 mg comprimido;Famotidina 40 mg comprimido;Hidróxido de alumínio + magnésio suspensão;Alginato de sódio + bicarbonato suspensão;Sucralfato 1 g comprimido;Domperidona 10 mg comprimido;Domperidona 1 mg/ml suspensão;Metoclopramida 10 mg comprimido;Metoclopramida 4 mg/ml gotas;Metoclopramida 10 mg/2 ml injeção;Ondansetrona 4 mg comprimido;Ondansetrona 8 mg comprimido;Ondansetrona 4 mg comprimido orodispersível;Ondansetrona 8 mg comprimido orodispersível;Bromoprida 10 mg cápsula;Bromoprida 4 mg/ml gotas;Dimenidrinato 50 mg comprimido;Dimenidrinato gotas;Loperamida 2 mg comprimido;Racecadotrila 100 mg cápsula;Racecadotrila sachê;Saccharomyces boulardii 200 mg cápsula;Saccharomyces boulardii sachê;Sais para reidratação oral sachê;Lactulose 667 mg/ml xarope;Macrogol sachê;Bisacodil 5 mg comprimido;Picossulfato de sódio 7,5 mg/ml gotas;Psyllium sachê;Óleo mineral frasco;Simeticona 40 mg comprimido;Simeticona 125 mg cápsula;Simeticona 75 mg/ml gotas;Trimebutina 200 mg comprimido;Pinavério 100 mg comprimido;Mesalazina 400 mg comprimido;Mesalazina 800 mg comprimido;Mesalazina 1 g supositório;Ácido ursodesoxicólico 150 mg comprimido;Ácido ursodesoxicólico 300 mg comprimido;Salbutamol 100 mcg aerossol;Salbutamol 2 mg/5 ml xarope;Salbutamol 5 mg/ml solução para nebulização;Fenoterol 5 mg/ml gotas para nebulização;Ipratrópio 0,25 mg/ml gotas para nebulização;Budesonida aerossol nasal 32 mcg;Budesonida aerossol nasal 64 mcg;Budesonida 0,25 mg/ml suspensão para nebulização;Budesonida 200 mcg cápsula inalatória;Beclometasona 50 mcg aerossol;Beclometasona 250 mcg aerossol;Beclometasona spray nasal;Fluticasona spray nasal 50 mcg;Mometasona spray nasal 50 mcg;Formoterol + budesonida 6/200 mcg pó inalatório;Formoterol + budesonida 12/400 mcg pó inalatório;Salmeterol + fluticasona 25/125 mcg aerossol;Salmeterol + fluticasona 50/250 mcg pó inalatório;Tiotrópio 2,5 mcg solução inalatória;Montelucaste 4 mg sachê;Montelucaste 5 mg comprimido mastigável;Montelucaste 10 mg comprimido;Ambroxol 30 mg/5 ml xarope adulto;Ambroxol 15 mg/5 ml xarope pediátrico;Bromexina 8 mg/5 ml xarope;Acetilcisteína 600 mg envelope;Acetilcisteína 200 mg envelope;Acetilcisteína 20 mg/ml xarope;Carbocisteína xarope;Dropropizina xarope;Dropropizina gotas;Levodropropizina xarope;Cloreto de sódio 0,9% solução nasal;Cloreto de sódio 0,9% soro fisiológico;Oximetazolina 0,05% spray nasal;Nafazolina 0,05% solução nasal;Clemastina 1 mg comprimido;Prometazina 25 mg/ml injeção;Epinastina 10 mg comprimido;Epinastina 20 mg comprimido;Desloratadina + pseudoefedrina comprimido;Loratadina + pseudoefedrina comprimido;Epinefrina 1 mg/ml injeção;Epinefrina autoinjetor 0,3 mg;Epinefrina autoinjetor 0,15 mg;Sertralina 25 mg comprimido;Sertralina 50 mg comprimido;Sertralina 100 mg comprimido;Fluoxetina 20 mg cápsula;Fluoxetina 20 mg/ml gotas;Escitalopram 10 mg comprimido;Escitalopram 15 mg comprimido;Escitalopram 20 mg comprimido;Escitalopram 20 mg/ml gotas;Citalopram 20 mg comprimido;Paroxetina 20 mg comprimido;Fluvoxamina 100 mg comprimido;Venlafaxina 37,5 mg cápsula;Venlafaxina 75 mg cápsula;Venlafaxina 150 mg cápsula;Desvenlafaxina 50 mg comprimido;Desvenlafaxina 100 mg comprimido;Duloxetina 30 mg cápsula;Duloxetina 60 mg cápsula;Bupropiona 150 mg comprimido;Bupropiona 300 mg comprimido;Mirtazapina 15 mg comprimido;Mirtazapina 30 mg comprimido;Mirtazapina 45 mg comprimido;Trazodona 50 mg comprimido;Trazodona 100 mg comprimido;Trazodona 150 mg comprimido;Vortioxetina 5 mg comprimido;Vortioxetina 10 mg comprimido;Vortioxetina 20 mg comprimido;Agomelatina 25 mg comprimido;Amitriptilina 10 mg comprimido;Amitriptilina 25 mg comprimido;Amitriptilina 75 mg comprimido;Nortriptilina 10 mg cápsula;Nortriptilina 25 mg cápsula;Nortriptilina 50 mg cápsula;Nortriptilina 75 mg cápsula;Clomipramina 25 mg comprimido;Clomipramina 75 mg comprimido;Imipramina 25 mg comprimido;Clonazepam 0,25 mg comprimido sublingual;Clonazepam 0,5 mg comprimido;Clonazepam 2 mg comprimido;Clonazepam 2,5 mg/ml gotas;Alprazolam 0,25 mg comprimido;Alprazolam 0,5 mg comprimido;Alprazolam 1 mg comprimido;Alprazolam 2 mg comprimido;Diazepam 5 mg comprimido;Diazepam 10 mg comprimido;Diazepam 10 mg/2 ml injeção;Lorazepam 1 mg comprimido;Lorazepam 2 mg comprimido;Bromazepam 3 mg comprimido;Bromazepam 6 mg comprimido;Midazolam 15 mg comprimido;Midazolam 5 mg/ml injeção;Zolpidem 5 mg comprimido sublingual;Zolpidem 10 mg comprimido;Zolpidem 6,25 mg comprimido de liberação prolongada;Zolpidem 12,5 mg comprimido de liberação prolongada;Eszopiclona 2 mg comprimido;Eszopiclona 3 mg comprimido;Melatonina 0,21 mg comprimido;Melatonina 3 mg comprimido;Quetiapina 25 mg comprimido;Quetiapina 100 mg comprimido;Quetiapina 200 mg comprimido;Quetiapina 50 mg comprimido XRO;Quetiapina 300 mg comprimido XRO;Risperidona 1 mg comprimido;Risperidona 2 mg comprimido;Risperidona 3 mg comprimido;Risperidona 1 mg/ml solução oral;Olanzapina 5 mg comprimido;Olanzapina 10 mg comprimido;Aripiprazol 10 mg comprimido;Aripiprazol 15 mg comprimido;Aripiprazol 20 mg comprimido;Haloperidol 1 mg comprimido;Haloperidol 5 mg comprimido;Haloperidol 2 mg/ml gotas;Haloperidol 5 mg/ml injeção;Clorpromazina 25 mg comprimido;Clorpromazina 100 mg comprimido;Lurasidona 40 mg comprimido;Lurasidona 80 mg comprimido;Clozapina 25 mg comprimido;Clozapina 100 mg comprimido;Lítio 300 mg comprimido;Lítio 450 mg comprimido CR;Ácido valproico 250 mg cápsula;Ácido valproico 500 mg comprimido;Ácido valproico 50 mg/ml xarope;Divalproato de sódio 250 mg comprimido;Divalproato de sódio 500 mg comprimido;Divalproato de sódio 500 mg comprimido ER;Lamotrigina 25 mg comprimido;Lamotrigina 50 mg comprimido;Lamotrigina 100 mg comprimido;Carbamazepina 200 mg comprimido;Carbamazepina 400 mg comprimido CR;Carbamazepina 20 mg/ml suspensão;Oxcarbazepina 300 mg comprimido;Oxcarbazepina 600 mg comprimido;Oxcarbazepina 60 mg/ml suspensão;Fenitoína 100 mg comprimido;Fenitoína 50 mg/ml injeção;Fenobarbital 100 mg comprimido;Fenobarbital 40 mg/ml gotas;Levetiracetam 250 mg comprimido;Levetiracetam 500 mg comprimido;Levetiracetam 750 mg comprimido;Levetiracetam 100 mg/ml solução oral;Topiramato 25 mg comprimido;Topiramato 50 mg comprimido;Topiramato 100 mg comprimido;Pregabalina 75 mg cápsula;Pregabalina 150 mg cápsula;Metilfenidato 10 mg comprimido;Metilfenidato 18 mg comprimido LA;Metilfenidato 36 mg comprimido LA;Metilfenidato 54 mg comprimido LA;Metilfenidato 20 mg cápsula LA;Metilfenidato 30 mg cápsula LA;Metilfenidato 40 mg cápsula LA;Lisdexanfetamina 30 mg cápsula;Lisdexanfetamina 50 mg cápsula;Lisdexanfetamina 70 mg cápsula;Atomoxetina 10 mg cápsula;Atomoxetina 40 mg cápsula;Modafinila 100 mg comprimido;Modafinila 200 mg comprimido;Donepezila 5 mg comprimido;Donepezila 10 mg comprimido;Rivastigmina adesivo 4,6 mg;Rivastigmina adesivo 9,5 mg;Rivastigmina 3 mg cápsula;Memantina 10 mg comprimido;Galantamina 8 mg cápsula;Galantamina 16 mg cápsula;Galantamina 24 mg cápsula;Levodopa + carbidopa 250 mg + 25 mg comprimido;Levodopa + benserazida 100 mg + 25 mg comprimido;Levodopa + benserazida 200 mg + 50 mg comprimido;Pramipexol 0,125 mg comprimido;Pramipexol 0,25 mg comprimido;Pramipexol 1 mg comprimido;Rasagilina 1 mg comprimido;Biperideno 2 mg comprimido;Flunarizina 10 mg cápsula;Cinarizina 25 mg comprimido;Cinarizina 75 mg comprimido;Betaistina 16 mg comprimido;Betaistina 24 mg comprimido;Naltrexona 50 mg comprimido;Vareniclina 0,5 mg comprimido;Vareniclina 1 mg comprimido;Nicotina adesivo 7 mg;Nicotina adesivo 14 mg;Nicotina adesivo 21 mg;Nicotina goma 2 mg;Nicotina goma 4 mg;Tansulosina 0,4 mg cápsula;Doxazosina 2 mg comprimido;Doxazosina 4 mg comprimido;Finasterida 5 mg comprimido;Dutasterida + tansulosina 0,5 mg + 0,4 mg cápsula;Solifenacina 5 mg comprimido;Solifenacina 10 mg comprimido;Mirabegrona 25 mg comprimido;Mirabegrona 50 mg comprimido;Sildenafila 25 mg comprimido;Sildenafila 50 mg comprimido;Sildenafila 100 mg comprimido;Tadalafila 5 mg comprimido;Tadalafila 20 mg comprimido;Fenazopiridina 100 mg comprimido;Fenazopiridina 200 mg comprimido;Sulfato ferroso 40 mg de ferro comprimido;Sulfato ferroso 25 mg/ml gotas;Ferro polimaltosado 100 mg comprimido mastigável;Ferro polimaltosado 50 mg/ml gotas;Ferro bisglicinato comprimido;Sacarato de hidróxido férrico 100 mg/5 ml injeção;Carboximaltose férrica 500 mg injeção;Ácido fólico 400 mcg comprimido;Cianocobalamina 1.000 mcg injeção;Cianocobalamina comprimido;Complexo B comprimido;Complexo B injeção;Tiamina 300 mg comprimido;Vitamina C 500 mg comprimido;Vitamina C 1 g comprimido efervescente;Vitamina A gotas;Vitamina E 400 UI cápsula;Vitamina K 10 mg/ml injeção;Cloreto de potássio 600 mg comprimido;Cloreto de potássio xarope 6%;Magnésio comprimido;Zinco gotas;Polivitamínico comprimido;Polivitamínico gotas;Polivitamínico gestante comprimido;Polivitamínico gestante cápsula;Ômega 3 1 g cápsula;Lágrima artificial (carmelose) 0,5% colírio;Hialuronato de sódio 0,15% colírio;Tobramicina 0,3% colírio;Tobramicina + dexametasona colírio;Moxifloxacino 0,5% colírio;Ciprofloxacino 0,3% colírio;Cetorolaco 0,5% colírio;Prednisolona 1% colírio;Olopatadina 0,1% colírio;Olopatadina 0,2% colírio;Cetotifeno 0,025% colírio;Cetotifeno 1 mg comprimido;Cetotifeno xarope;Latanoprosta 0,005% colírio;Timolol + dorzolamida colírio;Brimonidina 0,2% colírio;Tropicamida 1% colírio;Ciprofloxacino + hidrocortisona solução otológica;Polimixina B + neomicina + hidrocortisona solução otológica;Benzidamina spray;Benzidamina pastilha;Benzidamina solução para bochecho;Clorexidina 0,12% solução para bochecho;Amilmetacresol + álcool diclorobenzílico pastilha;Triancinolona orabase pomada oral;Ácido tranexâmico 50 mg/ml injeção;Misoprostol 25 mcg comprimido vaginal;Ocitocina 5 UI/ml injeção;Metronidazol + nistatina creme vaginal;Fenticonazol creme vaginal;Fenticonazol óvulo;Estriol 1 mg/g creme vaginal;Alopurinol 100 mg comprimido;Alopurinol 300 mg comprimido;Febuxostate 80 mg comprimido;Febuxostate 120 mg comprimido;Colchicina 1 mg comprimido;Glucosamina + condroitina sachê;Glucosamina + condroitina cápsula;Leflunomida 20 mg comprimido;Sulfassalazina 500 mg comprimido;Tofacitinibe 5 mg comprimido;Certolizumabe pegol 200 mg injeção;Golimumabe 50 mg injeção;Secuquinumabe 150 mg injeção;Secuquinumabe 300 mg injeção;Ixequizumabe 80 mg injeção;Risanquizumabe 150 mg injeção;Guselcumabe 100 mg injeção;Ustequinumabe 45 mg injeção;Ustequinumabe 90 mg injeção;Tildraquizumabe 100 mg injeção;Bimequizumabe 160 mg injeção;Dupilumabe 200 mg injeção;Dupilumabe 300 mg injeção;Tralocinumabe 150 mg injeção;Omalizumabe 150 mg injeção;Upadacitinibe 15 mg comprimido;Upadacitinibe 30 mg comprimido;Baricitinibe 2 mg comprimido;Baricitinibe 4 mg comprimido;Abrocitinibe 100 mg comprimido;Abrocitinibe 200 mg comprimido;Apremilaste 30 mg comprimido;Deucravacitinibe 6 mg comprimido;Rituximabe 500 mg injeção;Tocilizumabe 162 mg injeção;Abatacepte 125 mg injeção;Vedolizumabe 300 mg injeção;Denosumabe 60 mg injeção;Toxina botulínica 100 U injeção;Orlistate 120 mg cápsula;Sibutramina 10 mg cápsula;Sibutramina 15 mg cápsula;Hioscina butilbrometo 10 mg comprimido;Dimeticona gotas;Glicose 50% injeção;Soro fisiológico 0,9% bolsa;Ringer lactato bolsa;Lidocaína 2% injeção;Lidocaína 2% gel;Hidroxizina xarope;Dexpantenol pomada;Óxido de zinco + retinol pomada;Sulfadiazina de prata creme;Água para injeção ampola
+M|Gino-Canesten|Clotrimazol
+M|Glifage|Metformina
+M|Glifage XR|Metformina
+M|Guttalax|Picossulfato de sódio
+M|Gynera|Etinilestradiol + gestodeno
+M|Haldol|Haloperidol
+M|Hidantal|Fenitoína
+M|Higroton|Clortalidona
+M|Hipoglós|Óxido de zinco + retinol
+M|Hixizine|Hidroxizina
+M|Humalog|Insulina lispro
 M|Humira|40 mg injeção;80 mg injeção
+M|Ilumya|Tildraquizumabe
+M|Imosec|Loperamida
+M|Isordil|Isossorbida
 M|Ixium|Creme
+M|Janumet|Sitagliptina + metformina
+M|Januvia|Sitagliptina
+M|Jardiance|Empagliflozina
+M|Keflex|Cefalexina
+M|Keppra|Levetiracetam
+M|Klaricid|Claritromicina
+M|Labirin|Betaistina
+M|Lacrifilm|Carmelose
+M|Lamictal|Lamotrigina
 M|Lamisil|Creme;Comprimido 250 mg
+M|Lantus|Insulina glargina
+M|Lasix|Furosemida
+M|Latuda|Lurasidona
+M|Leponex|Clozapina
+M|Lexapro|Escitalopram
+M|Lexotan|Bromazepam
+M|Lioresal|Baclofeno
+M|Lipidil|Fenofibrato
+M|Lipitor|Atorvastatina
 M|Loceryl|Esmalte
+M|Lorax|Lorazepam
+M|Losec|Omeprazol
+M|Luftal|Simeticona
+M|Luvox|Fluvoxamina
+M|Lyrica|Pregabalina
+M|Mabthera|Rituximabe
+M|Macrodantina|Nitrofurantoína
+M|Marevan|Varfarina
+M|Materna|Polivitamínico gestante
+M|Maxalt|Rizatriptana
+M|Mesacol|Mesalazina
+M|Metamucil|Psyllium
+M|Meticorten|Prednisona
+M|Micardis|Telmisartana
+M|Micostatin|Nistatina
+M|Miosan|Ciclobenzaprina
+M|Monocordil|Isossorbida
+M|Monuril|Fosfomicina
+M|Motilium|Domperidona
+M|Mounjaro|Tirzepatida
+M|Mucosolvan|Ambroxol
+M|Muvinlax|Macrogol
+M|Mylanta Plus|Hidróxido de alumínio + magnésio
+M|Myrbetric|Mirabegrona
+M|Naramig|Naratriptana
+M|Nasonex|Mometasona
+M|Natrilix|Indapamida
 M|Nebacetin|Pomada
+M|Nebilet|Nebivolol
+M|Neosaldina|Dipirona + isometepteno + cafeína
 M|Neotigason|10 mg cápsula;25 mg cápsula
+M|Neutrofer|Ferro bisglicinato
+M|Nexium|Esomeprazol
+M|Nicorette|Nicotina
+M|Niquitin|Nicotina
+M|Nisulid|Nimesulida
 M|Nizoral|Creme;Shampoo
+M|Noripurum|Ferro polimaltosado
+M|Norvasc|Anlodipino
+M|Novalgina|Dipirona
+M|NovoRapid|Insulina asparte
 M|Olumiant|2 mg comprimido;4 mg comprimido
+M|Omcilon-A Orabase|Triancinolona
+M|Optive|Carmelose
+M|Orencia|Abatacepte
+M|Oroxadin|Ciprofibrato
+M|Os-Cal D|Carbonato de cálcio + colecalciferol
+M|Otezla|Apremilaste
+M|Otosporin|Polimixina B + neomicina + hidrocortisona
+M|Ovestrion|Estriol
+M|Ozempic|Semaglutida
+M|Pamelor|Nortriptilina
+M|Pantelmin|Mebendazol
+M|Pantozol|Pantoprazol
+M|Pariet|Rabeprazol
+M|Patanol|Olopatadina
+M|Patz|Zolpidem
+M|Periogard|Clorexidina 0,12%
+M|Plaquenil|Hidroxicloroquina
+M|Plasil|Metoclopramida
+M|Plavix|Clopidogrel
 M|Polaramine|Comprimido;Creme;Solução
+M|Pondera|Paroxetina
+M|Pradaxa|Dabigatrana
+M|Prazol|Lansoprazol
+M|Pred Fort|Prednisolona
+M|Predsim|Prednisolona
+M|Pristiq|Desvenlafaxina
+M|Procoralan|Ivabradina
+M|Profenid|Cetoprofeno
+M|Prolia|Denosumabe
+M|Prolopa|Levodopa + benserazida
+M|Propecia|Finasterida
+M|Proscar|Finasterida
 M|Protopic|0,03% pomada;0,1% pomada
+M|Prozac|Fluoxetina
+M|Prysma|Eszopiclona
 M|Psorex|Creme;Pomada;Capilar
+M|Puran T4|Levotiroxina
+M|Pyridium|Fenazopiridina
 M|Quadriderm|Creme;Pomada
+M|Reconter|Escitalopram
+M|Redoxon|Vitamina C
+M|Remeron|Mirtazapina
 M|Remicade|100 mg injeção
+M|Reminyl|Galantamina
+M|Renitec|Enalapril
+M|Reuquinol|Hidroxicloroquina
+M|Revia|Naltrexona
+M|Rinosoro|Cloreto de sódio 0,9%
 M|Rinvoq|15 mg comprimido;30 mg comprimido
+M|Risperdal|Risperidona
+M|Ritalina|Metilfenidato
+M|Ritmonorm|Propafenona
+M|Rivotril|Clonazepam
 M|Roacutan|10 mg cápsula;20 mg cápsula
+M|Rocefin|Ceftriaxona
 M|Rozex|0,75% gel
+M|Rybelsus|Semaglutida
+M|Saxenda|Liraglutida
+M|Secnidal|Secnidazol
+M|Secotex|Tansulosina
+M|Selene|Etinilestradiol + ciproterona
+M|Selozok|Metoprolol
+M|Seretide|Salmeterol + fluticasona
+M|Seroquel|Quetiapina
+M|Sibelium|Flunarizina
+M|Sifrol|Pramipexol
+M|Simponi|Golimumabe
+M|Sinemet|Levodopa + carbidopa
+M|Singulair|Montelucaste
+M|Sirdalud|Tizanidina
 M|Skyrizi|150 mg injeção
+M|Slow-K|Cloreto de potássio
+M|Solu-Medrol|Metilprednisolona
 M|Soolantra|1% creme
+M|Sorine|Nafazolina
+M|Sotyktu|Deucravacitinibe
+M|Spiriva|Tiotrópio
+M|Stavigile|Modafinila
 M|Stelara|45 mg injeção;90 mg injeção
+M|Stilnox|Zolpidem
+M|Strepsils|Amilmetacresol + álcool diclorobenzílico
+M|Stugeron|Cinarizina
+M|Sumax|Sumatriptana
+M|Symbicort|Formoterol + budesonida
+M|Synthroid|Levotiroxina
+M|Talerc|Epinastina
 M|Taltz|80 mg injeção
+M|Tamiflu|Oseltamivir
+M|Tapazol|Metimazol
 M|Tarfic|0,03% pomada;0,1% pomada
+M|Tavanic|Levofloxacino
+M|Tegretol|Carbamazepina
+M|Tilatil|Tenoxicam
+M|Tiorfan|Racecadotrila
+M|Tobradex|Tobramicina + dexametasona
+M|Tobrex|Tobramicina
+M|Topamax|Topiramato
+M|Toragesic|Cetorolaco
+M|Torsilax|Carisoprodol + paracetamol + diclofenaco + cafeína
+M|Toujeo|Insulina glargina
+M|Tramal|Tramadol
+M|Transamin|Ácido tranexâmico
+M|Trayenta|Linagliptina
 M|Tremfya|100 mg injeção
+M|Tresiba|Insulina degludeca
 M|Tri-Luma|Creme
+M|Triatec|Ramipril
+M|Trileptal|Oxcarbazepina
 M|Trok|Creme;Pomada;N Creme;N Pomada;G Creme
+M|Trulicity|Dulaglutida
+M|Tryptanol|Amitriptilina
+M|Tylenol|Paracetamol
+M|Tylex|Paracetamol + codeína
+M|Ultracet|Tramadol + paracetamol
+M|Ursacol|Ácido ursodesoxicólico
+M|Utrogestan|Progesterona
+M|Valdoxan|Agomelatina
+M|Valium|Diazepam
+M|Vastarel|Trimetazidina
+M|Venvanse|Lisdexanfetamina
 M|Verutex|Creme;B Creme
+M|Vesicare|Solifenacina
+M|Viagra|Sildenafila
+M|Vibral|Dropropizina
+M|Vibramicina|Doxiciclina
+M|Victoza|Liraglutida
+M|Vigamox|Moxifloxacino
 M|Vitacid|0,025% creme;0,05% creme;Plus gel;Acne gel
 M|Vodol|Creme;Loção;Pó
+M|Voltaren|Diclofenaco sódico
+M|Vonau|Ondansetrona
+M|Vytorin|Ezetimiba + sinvastatina
+M|Wegovy|Semaglutida
+M|Wellbutrin XL|Bupropiona
+M|Xalatan|Latanoprosta
+M|Xarelto|Rivaroxabana
+M|Xeljanz|Tofacitinibe
+M|Xenical|Orlistate
 M|Xolair|150 mg injeção
-M|Zovirax|Creme`.split('\n').flatMap(l=>{const[t,m,p]=l.split('|');return p.split(';').map(n=>({t,m,n}))});
+M|Xylocaína|Lidocaína
+M|Yasmin|Etinilestradiol + drospirenona
+M|Yaz|Etinilestradiol + drospirenona
+M|Zaditen|Cetotifeno
+M|Zentel|Albendazol
+M|Zetia|Ezetimiba
+M|Zinnat|Cefuroxima
+M|Zitromax|Azitromicina
+M|Zocor|Sinvastatina
+M|Zoloft|Sertralina
+M|Zoltec|Fluconazol
+M|Zovirax|Creme
+M|Zyban|Bupropiona
+M|Zyloric|Alopurinol
+M|Zyprexa|Olanzapina
+M|Zyrtec|Cetirizina
+M|Zyxem|Levocetirizina`.split('\n').flatMap(l=>{const[t,m,p]=l.split('|');return p.split(';').map(n=>({t,m,n}))});
